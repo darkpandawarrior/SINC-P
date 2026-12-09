@@ -63,7 +63,7 @@ npm run test:e2e          # needs the app running
 npm run audit             # fails on a high or critical advisory
 ```
 
-Some suites talk to a real Postgres on purpose, because row-level security and triggers are database behaviour and a mock would assert nothing. Without a database they skip and print the command to run. Coverage thresholds in `vitest.config.ts` are 70% lines, 65% functions, 60% branches. CI runs typecheck, lint, the RLS check, `run.sh`, coverage and the build; the strategy is in [docs/testing.md](docs/testing.md).
+Some suites talk to a real Postgres on purpose, because row-level security and triggers are database behaviour and a mock would assert nothing. Without a database they skip and print the command to run. Coverage thresholds in `vitest.config.mts` are 70% lines, 65% functions, 60% branches. CI runs typecheck, lint, the RLS check, `run.sh`, coverage and the build; the strategy is in [docs/testing.md](docs/testing.md).
 
 ## How it is built
 
